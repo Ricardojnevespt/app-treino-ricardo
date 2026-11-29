@@ -1,0 +1,386 @@
+{
+ "semana": "2026-11-29",
+ "titulo": "Semana de 30 Nov a 6 Dez · Fase 2",
+ "estado": "Proposta de 29 Nov (revista às 21h15): Força A passa para segunda, com Zona 2 a seguir.",
+ "regras": [
+  "Compostos a RPE 8 (2 na reserva). Última série de máquinas e isolamento a RPE 9. Nunca à falha.",
+  "Hip thrust, goblet e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
+  "3 séries em tudo. Topo das reps em todas as séries → sobe na sessão seguinte. Saltos até ~10 %.",
+  "Lombar até 3/10 e a não piorar. Acima disso o exercício sai da sessão.",
+  "DuoResp no saco: só se a falta de ar não passar em 1-2 min de descanso."
+ ],
+ "zona2": "Zona 2: 140-150 bpm, teto 155. Em casa: Suito em ERG a 95-105 W. Acima de 150 baixa os watts; abaixo de 140 sobe 5 W.",
+ "fcRegra": "Se a média de 7 dias da FC de repouso estiver em 72 bpm ou mais no próprio dia, faz Zona 2 leve em casa em vez do ginásio.",
+ "bandeiras": "Parar e avisar: dor ou aperto no peito · tonturas · batimento irregular · falta de ar desproporcionada · FC que não desce em 2 min · urina escura ou dor muscular desproporcionada nos dias seguintes. Cãibra: para o exercício, não a sessão.",
+ "aquecimentoForca": {
+  "duracao": "~10 min",
+  "itens": [
+   "Elíptica ou bicicleta 5 min",
+   "Gato-camelo",
+   "Rotação torácica",
+   "Joelho-à-parede",
+   "Y-T-W 1 × 6 com 2-4 kg (ativação, não conta como série)",
+   "Queixo para trás 10 × 5 s (de pé, costas na parede, recolher o queixo sem baixar a cabeça)"
+  ]
+ },
+ "arrefecimentoForca": {
+  "duracao": "~5 min",
+  "itens": [
+   "Alongamento do peitoral no batente da porta",
+   "Alongamento dos flexores da anca",
+   "Respiração 2 min"
+  ]
+ },
+ "dias": [
+  {
+   "d": "2026-11-30",
+   "tipo": "forca",
+   "id": "A",
+   "titulo": "Força A",
+   "foco": "puxar + anca + empurrar",
+   "series": 21,
+   "local": "Base 519",
+   "duracao": "~95 min",
+   "pesagem": true,
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "remada_baixa",
+     "nome": "Remada baixa, pega neutra",
+     "maq": "polia baixa",
+     "sr": "3 × 10-12",
+     "ult": "55 (17 Nov)",
+     "kg": 55,
+     "nota": ""
+    },
+    {
+     "n": "2",
+     "k": "puxada",
+     "nome": "Puxada alta, pega neutra",
+     "maq": "polia alta",
+     "sr": "3 × 10-12",
+     "ult": "45",
+     "kg": 45,
+     "nota": "12 em todas → 47,5 na próxima"
+    },
+    {
+     "n": "3",
+     "k": "hip_thrust",
+     "nome": "Hip thrust",
+     "maq": "máquina de glúteos",
+     "sr": "3 × 10",
+     "ult": "70",
+     "kg": 70,
+     "nota": "Nunca além de 2 na reserva"
+    },
+    {
+     "n": "4",
+     "k": "prensa",
+     "nome": "Prensa",
+     "maq": "45°",
+     "sr": "3 × 12",
+     "ult": "160",
+     "kg": 160,
+     "nota": "2 na reserva; senão 140"
+    },
+    {
+     "n": "5",
+     "k": "supino_incl",
+     "nome": "Supino inclinado",
+     "maq": "Panatta",
+     "sr": "3 × 10-12",
+     "ult": "15 /lado",
+     "kg": 15,
+     "un": "kg/lado",
+     "nota": "12 em todas → 17,5"
+    },
+    {
+     "n": "6a",
+     "k": "elev_lat_halt",
+     "nome": "Elevação lateral",
+     "maq": "halteres",
+     "sr": "3 × 12-15",
+     "ult": "6 (11 Nov)",
+     "kg": 6,
+     "nota": "Última série RPE 9",
+     "ss": "6b"
+    },
+    {
+     "n": "6b",
+     "k": "pallof",
+     "nome": "Pallof press",
+     "maq": "multi-polia",
+     "sr": "3 × 10/lado",
+     "ult": "25 (11 Nov)",
+     "kg": 25,
+     "nota": "Superset com a 6a",
+     "ss": "6a"
+    }
+   ],
+   "cardio": {
+    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
+    "dur": "20-30 min",
+    "alvo": "140-150 bpm · antes do balneário"
+   },
+   "nota": "A coluna de 24 Nov ficou em branco: a base é a de 17 Nov."
+  },
+  {
+   "d": "2026-12-01",
+   "tipo": "opcional",
+   "titulo": "Feriado",
+   "local": "casa",
+   "cardio": {
+    "nome": "Zona 2 em casa (opcional)",
+    "dur": "30-45 min",
+    "alvo": "140-150 bpm · Suito ERG 95-105 W"
+   }
+  },
+  {
+   "d": "2026-12-02",
+   "tipo": "livre",
+   "titulo": "Livre",
+   "pesagem": true,
+   "nota": "Medição postural às 20h00, descalço: foto de perfil, nuca-parede (cm), prancha na bola (s), sentar-levantar em 30 s."
+  },
+  {
+   "d": "2026-12-03",
+   "tipo": "forca",
+   "id": "B",
+   "titulo": "Força B",
+   "foco": "puxar + joelho + isquios + carry",
+   "series": 27,
+   "local": "Base 519 · 17h30",
+   "duracao": "~80 min",
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "remada_peito",
+     "nome": "Remada peito apoiado",
+     "maq": "máquina iso-lateral",
+     "sr": "3 × 10-12",
+     "ult": "por escrever",
+     "kg": 17.5,
+     "un": "kg/braço",
+     "nota": ""
+    },
+    {
+     "n": "2",
+     "k": "suitcase",
+     "nome": "Suitcase carry",
+     "maq": "halter ou kettlebell, uma mão",
+     "sr": "3 × 30 m/lado",
+     "ult": "novo",
+     "kg": 20,
+     "nota": "Calibração. Braço esticado, tronco direito sem inclinar para o lado do peso, ombros para trás e para baixo. Se inclinares, desce 4 kg.",
+     "novo": true
+    },
+    {
+     "n": "3",
+     "k": "goblet",
+     "nome": "Goblet",
+     "maq": "halter",
+     "sr": "3 × 10-12",
+     "ult": "24 (12 Nov)",
+     "kg": 24,
+     "nota": "Nunca além de 2 na reserva. Lombar > 3/10: RPE 6"
+    },
+    {
+     "n": "4",
+     "k": "leg_curl",
+     "nome": "Leg curl sentado",
+     "maq": "máquina de flexão de pernas, sentado",
+     "sr": "3 × 10-12",
+     "ult": "30",
+     "kg": 30,
+     "nota": "Última série RPE 9"
+    },
+    {
+     "n": "5",
+     "k": "face_pull",
+     "nome": "Face pull",
+     "maq": "multi-polia, corda",
+     "sr": "3 × 12-15",
+     "ult": "por escrever",
+     "kg": 20,
+     "nota": "Última série RPE 9"
+    },
+    {
+     "n": "6a",
+     "k": "triceps",
+     "nome": "Tríceps na polia, corda",
+     "maq": "multi-polia",
+     "sr": "3 × 12",
+     "ult": "por escrever",
+     "kg": 20,
+     "nota": "Última série RPE 9",
+     "ss": "6b"
+    },
+    {
+     "n": "6b",
+     "k": "gemeos",
+     "nome": "Gémeos + levantamento de tibial",
+     "maq": "máquina",
+     "sr": "3 × 12 + 3 × 15",
+     "ult": "70 (12 Nov)",
+     "kg": 70,
+     "nota": "Superset com a 6a · tibial ao peso do corpo",
+     "ss": "6a"
+    },
+    {
+     "n": "7",
+     "k": "hiperext",
+     "nome": "Hiperextensão a 45°",
+     "maq": "banco de lombares",
+     "sr": "3 × 10-12",
+     "ult": "corpo",
+     "kg": 0,
+     "nota": "Corpo · RPE 6. Lombar > 3/10: sai, faz bird dog 3 × 8/lado"
+    }
+   ],
+   "cardio": {
+    "nome": "Zona 2 · bicicleta (se der)",
+    "dur": "12-15 min",
+    "alvo": "140-150 bpm"
+   },
+   "nota": "A coluna de 26 Nov ficou em branco (Garmin: 14 séries em 30 min)."
+  },
+  {
+   "d": "2026-12-04",
+   "tipo": "opcional",
+   "titulo": "Livre",
+   "pesagem": true,
+   "cardio": {
+    "nome": "Zona 2 em casa (opcional)",
+    "dur": "30 min",
+    "alvo": "140-150 bpm"
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "tipo": "bike",
+   "id": "Z2",
+   "titulo": "Zona 2 longa com intervalos",
+   "local": "casa",
+   "duracao": "60 min",
+   "blocos": [
+    "15 min a 140-150 bpm",
+    "4 × 2 min fortes (meia frase ainda sai), 3 min leves entre cada. Sentado. O seguinte só quando a frase inteira voltar.",
+    "O resto em Zona 2, 140-150 bpm",
+    "Arrefecer 5 min a rodar leve"
+   ],
+   "aquecimento": [
+    "Os primeiros 15 min em Zona 2 servem de aquecimento"
+   ],
+   "arrefecimento": [
+    "5 min a rodar leve",
+    "Alongamento dos flexores da anca"
+   ],
+   "nota": "Pico por esforço e tempo, não por bpm. Se aparecer tosse ou falta de ar desproporcionada, ficas só em Zona 2."
+  },
+  {
+   "d": "2026-12-06",
+   "tipo": "forca",
+   "id": "C",
+   "titulo": "Força C",
+   "foco": "cadeia posterior + empurrar + ombro e braços",
+   "series": 30,
+   "local": "Base 519",
+   "duracao": "~80 min",
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "hiperext",
+     "nome": "Hiperextensão a 45°",
+     "maq": "banco de lombares",
+     "sr": "3 × 10-12",
+     "ult": "corpo",
+     "kg": 0,
+     "nota": "Corpo · RPE 6"
+    },
+    {
+     "n": "2",
+     "k": "leg_curl",
+     "nome": "Leg curl sentado",
+     "maq": "máquina de flexão de pernas",
+     "sr": "3 × 10-12",
+     "ult": "30",
+     "kg": 30,
+     "nota": "Última série RPE 9"
+    },
+    {
+     "n": "3",
+     "k": "step_up",
+     "nome": "Step-up",
+     "maq": "plyo box 51 cm",
+     "sr": "3 × 8/lado",
+     "ult": "corpo",
+     "kg": 0,
+     "nota": "Halteres se for fácil"
+    },
+    {
+     "n": "4",
+     "k": "supino_plano",
+     "nome": "Supino plano",
+     "maq": "Panatta",
+     "sr": "3 × 10",
+     "ult": "15 /lado",
+     "kg": 15,
+     "un": "kg/lado",
+     "nota": "20 se sair limpo"
+    },
+    {
+     "n": "5",
+     "k": "landmine",
+     "nome": "Landmine press",
+     "maq": "barra no canto do rack",
+     "sr": "3 × 8/lado",
+     "ult": "barra + 5",
+     "kg": 5,
+     "un": "kg + barra",
+     "nota": ""
+    },
+    {
+     "n": "6",
+     "k": "reverse_fly",
+     "nome": "Reverse fly",
+     "maq": "máquina reverse flight",
+     "sr": "3 × 12-15",
+     "ult": "20",
+     "kg": 20,
+     "nota": "Ombros em baixo; última série RPE 9"
+    },
+    {
+     "n": "7",
+     "k": "elev_lat_maq",
+     "nome": "Elevação lateral",
+     "maq": "máquina deltoid raise",
+     "sr": "3 × 12-15",
+     "ult": "10",
+     "kg": 10,
+     "nota": "Última série RPE 9"
+    },
+    {
+     "n": "8",
+     "k": "curl_martelo",
+     "nome": "Curl martelo",
+     "maq": "halteres",
+     "sr": "3 × 10-12",
+     "ult": "10",
+     "kg": 10,
+     "nota": "Última série RPE 9"
+    },
+    {
+     "n": "9",
+     "k": "pushup_plus",
+     "nome": "Push-up plus + dead bug",
+     "maq": "banco",
+     "sr": "3 × 10 + 3 × 8/lado",
+     "ult": "corpo",
+     "kg": 0,
+     "nota": "Superset"
+    }
+   ],
+   "nota": "Força primeiro, cardio depois."
+  }
+ ]
+}
