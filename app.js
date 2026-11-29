@@ -16,7 +16,7 @@ const NOMES = {
   supino_plano: "Supino plano Panatta", supino_incl: "Supino inclinado Panatta", reverse_fly_mf: "Reverse fly (Multi Flight)",
   reverse_fly: "Reverse fly (reverse flight)", triceps: "Tríceps corda", pallof: "Pallof press", goblet: "Goblet",
   gemeos: "Gémeos", leg_ext: "Leg extension", leg_curl: "Leg curl sentado", suitcase: "Suitcase carry",
-  landmine: "Landmine press", hiperext: "Hiperextensão 45°", step_up: "Step-up", pushup_plus: "Push-up plus",
+  landmine: "Landmine press", hiperext: "Hiperextensão 45°", step_up: "Step-up", pushup_plus: "Push-up plus", peck_deck: "Crucifixo (peck deck)", curl_biceps: "Curl de bíceps",
 };
 const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
@@ -262,12 +262,12 @@ function exCard(dia, e) {
   const n = Math.max(3, ex.sets.length);
   const prev = lastLogged(e.k, dia.d);
   const un = e.un || "kg";
-  const kgTxt = e.kg ? fmtN(e.kg) : "corpo";
+  const kgTxt = e.kg == null ? "?" : e.kg ? fmtN(e.kg) : "corpo";
   let sets = `<div class="set"><span></span><span class="set-h">kg</span><span class="set-h">reps</span><span class="set-h">RPE</span></div>`;
   for (let i = 0; i < n; i++) {
     const s = ex.sets[i] || {};
     sets += `<div class="set" data-set="${i}"><span class="si">${i + 1}</span>
-      <label class="field"><input inputmode="decimal" aria-label="kg série ${i + 1}" data-f="kg" value="${s.kg ?? ""}" placeholder="${e.kg || 0}"><span>kg</span></label>
+      <label class="field"><input inputmode="decimal" aria-label="kg série ${i + 1}" data-f="kg" value="${s.kg ?? ""}" placeholder="${e.kg ?? ""}"><span>kg</span></label>
       <label class="field"><input inputmode="numeric" aria-label="reps série ${i + 1}" data-f="reps" value="${s.reps ?? ""}" placeholder="${repsTarget(e.sr)}"></label>
       <div class="rpe">${[6, 7, 8, 9, 10].map((r) => `<button type="button" data-rpe="${r}" class="${s.rpe === r ? "on r" + r : ""}" aria-pressed="${s.rpe === r}">${r}</button>`).join("")}</div></div>`;
   }

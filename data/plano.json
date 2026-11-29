@@ -1,7 +1,7 @@
 {
  "semana": "2026-11-29",
  "titulo": "Semana de 30 Nov a 6 Dez · Fase 2",
- "estado": "Proposta de 29 Nov (revista às 21h15): Força A passa para segunda, com Zona 2 a seguir.",
+ "estado": "Aprovada a 29 Nov. Revista às 21h41, mais exigente: 93 séries (A 27 · B 33 · C 33).",
  "regras": [
   "Compostos a RPE 8 (2 na reserva). Última série de máquinas e isolamento a RPE 9. Nunca à falha.",
   "Hip thrust, goblet e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
@@ -38,7 +38,7 @@
    "id": "A",
    "titulo": "Força A",
    "foco": "puxar + anca + empurrar",
-   "series": 21,
+   "series": 27,
    "local": "Base 519",
    "duracao": "~95 min",
    "pesagem": true,
@@ -84,6 +84,17 @@
      "nota": "2 na reserva; senão 140"
     },
     {
+     "n": "4b",
+     "k": "leg_ext",
+     "nome": "Extensão de pernas",
+     "maq": "máquina",
+     "sr": "3 × 10-12",
+     "ult": "35 (feito 1×)",
+     "kg": 35,
+     "nota": "Última série RPE 9",
+     "novo": true
+    },
+    {
      "n": "5",
      "k": "supino_incl",
      "nome": "Supino inclinado",
@@ -93,6 +104,17 @@
      "kg": 15,
      "un": "kg/lado",
      "nota": "12 em todas → 17,5"
+    },
+    {
+     "n": "5b",
+     "k": "peck_deck",
+     "nome": "Crucifixo",
+     "maq": "peck deck",
+     "sr": "3 × 10-12",
+     "ult": "novo",
+     "kg": null,
+     "nota": "Calibração: 2-3 na reserva. Escreve o peso que usares.",
+     "novo": true
     },
     {
      "n": "6a",
@@ -119,7 +141,7 @@
    ],
    "cardio": {
     "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
-    "dur": "20-30 min",
+    "dur": "20 min",
     "alvo": "140-150 bpm · antes do balneário"
    },
    "nota": "A coluna de 24 Nov ficou em branco: a base é a de 17 Nov."
@@ -148,7 +170,7 @@
    "id": "B",
    "titulo": "Força B",
    "foco": "puxar + joelho + isquios + carry",
-   "series": 27,
+   "series": 33,
    "local": "Base 519 · 17h30",
    "duracao": "~80 min",
    "exercicios": [
@@ -195,14 +217,26 @@
      "nota": "Última série RPE 9"
     },
     {
-     "n": "5",
+     "n": "5a",
      "k": "face_pull",
      "nome": "Face pull",
      "maq": "multi-polia, corda",
      "sr": "3 × 12-15",
      "ult": "por escrever",
      "kg": 20,
-     "nota": "Última série RPE 9"
+     "nota": "Última série RPE 9",
+     "ss": "5b"
+    },
+    {
+     "n": "5b",
+     "k": "elev_lat_halt",
+     "nome": "Elevação lateral",
+     "maq": "halteres",
+     "sr": "3 × 12-15",
+     "ult": "6",
+     "kg": 6,
+     "nota": "Superset com a 5a · última série RPE 9",
+     "novo": true
     },
     {
      "n": "6a",
@@ -217,14 +251,24 @@
     },
     {
      "n": "6b",
+     "k": "curl_biceps",
+     "nome": "Curl de bíceps",
+     "maq": "halteres",
+     "sr": "3 × 10-12",
+     "ult": "novo",
+     "kg": 8,
+     "nota": "Superset com a 6a · última série RPE 9",
+     "novo": true
+    },
+    {
+     "n": "6c",
      "k": "gemeos",
      "nome": "Gémeos + levantamento de tibial",
      "maq": "máquina",
      "sr": "3 × 12 + 3 × 15",
      "ult": "70 (12 Nov)",
      "kg": 70,
-     "nota": "Superset com a 6a · tibial ao peso do corpo",
-     "ss": "6a"
+     "nota": "Tibial ao peso do corpo"
     },
     {
      "n": "7",
@@ -283,7 +327,7 @@
    "id": "C",
    "titulo": "Força C",
    "foco": "cadeia posterior + empurrar + ombro e braços",
-   "series": 30,
+   "series": 33,
    "local": "Base 519",
    "duracao": "~80 min",
    "exercicios": [
@@ -360,14 +404,25 @@
      "nota": "Última série RPE 9"
     },
     {
-     "n": "8",
+     "n": "8a",
      "k": "curl_martelo",
      "nome": "Curl martelo",
      "maq": "halteres",
      "sr": "3 × 10-12",
      "ult": "10",
      "kg": 10,
-     "nota": "Última série RPE 9"
+     "nota": "Última série RPE 9 · superset com a 8b"
+    },
+    {
+     "n": "8b",
+     "k": "triceps",
+     "nome": "Tríceps na polia, corda",
+     "maq": "multi-polia",
+     "sr": "3 × 12",
+     "ult": "20",
+     "kg": 20,
+     "nota": "Superset com a 8a · última série RPE 9",
+     "novo": true
     },
     {
      "n": "9",
