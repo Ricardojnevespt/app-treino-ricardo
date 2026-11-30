@@ -210,6 +210,7 @@ function viewHoje(m) {
   }).join("");
 
   let html = `<div class="strip">${strip}</div>`;
+  if (!S.cfg.token) html += `<a class="card hint w" href="#ajustes" style="text-decoration:none">Os registos estão só neste telemóvel. Liga a sincronização com o GitHub em Ajustes para não os perderes.</a>`;
   const l = logFor(dia.d);
   const chips = [];
   if (dia.local) chips.push(`<span class="chip">${esc(dia.local)}</span>`);
@@ -344,6 +345,9 @@ function bindHoje(m, dia) {
     const setAt = (i) => { const ex = getEx(); while (ex.sets.length <= i) ex.sets.push({}); return ex.sets[i]; };
     card.querySelectorAll(".set[data-set]").forEach((row) => {
       const i = +row.dataset.set;
+      row.querySelectorAll("input").forEach((inp) => inp.addEventListener("input", () => {
+        const s = setAt(i); s[inp.dataset.f] = num(inp.value); touch(ensureLog(dia));
+      }));
       row.querySelectorAll("input").forEach((inp) => inp.addEventListener("change", () => {
         const s = setAt(i); s[inp.dataset.f] = num(inp.value);
         if (inp.dataset.f === "reps" && s.kg == null && e.kg != null) { s.kg = e.kg; row.querySelector('[data-f="kg"]').value = e.kg; }
@@ -363,6 +367,7 @@ function bindHoje(m, dia) {
       touch(ensureLog(dia)); refreshCard(card, dia, e);
     });
   });
+  m.querySelectorAll("[data-c]").forEach((inp) => inp.addEventListener("input", () => { const l = ensureLog(dia); l.cardio[inp.dataset.c] = num(inp.value); touch(l); }));
   m.querySelectorAll("[data-c]").forEach((inp) => inp.addEventListener("change", () => {
     const l = ensureLog(dia); l.cardio[inp.dataset.c] = num(inp.value); touch(l);
     const card = inp.closest(".card"); card.querySelector(".hint")?.remove();
@@ -374,7 +379,7 @@ function bindHoje(m, dia) {
     $("#lombarN").textContent = l.lombar > 3 ? "Acima de 3: o exercício que a puxa sai da sessão." : "Até 3/10 e a não piorar."; touch(l);
   });
   $("#caibras", m)?.addEventListener("change", (ev) => { const l = ensureLog(dia); l.caibras = ev.target.value || null; touch(l); });
-  $("#notas", m)?.addEventListener("change", (ev) => { const l = ensureLog(dia); l.notas = ev.target.value; touch(l); });
+  $("#notas", m)?.addEventListener("input", (ev) => { const l = ensureLog(dia); l.notas = ev.target.value; touch(l); });
   $("#concluir", m)?.addEventListener("click", () => {
     const l = ensureLog(dia); l.feito = !l.feito; touch(l); render();
     toast(l.feito ? "Sessão concluída. Bom trabalho." : "Sessão reaberta.");
@@ -609,7 +614,7 @@ async function doSync(verbose) {
     }
     setSync("ok", "Sincronizado " + new Date().toLocaleTimeString("pt-PT", { hour: "2-digit", minute: "2-digit" }));
     if (verbose) toast("Sincronizado com o GitHub.");
-    if (changedLocal) render();
+    if (changedLocal && !(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName))) render();
   } catch (e) {
     setSync("err", e.message || "Sem ligação"); if (verbose) toast("Falhou: " + (e.message || "sem ligação"));
   } finally { syncing = false; }
@@ -624,6 +629,7 @@ async function loadData(force) {
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
 let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => route() === "evolucao" && render(), 200); });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") doSync(false); });
+try { navigator.storage?.persist?.(); } catch {}
 render();
 loadData().catch(() => { $("#main").innerHTML = `<div class="card empty">Não consegui carregar o plano. Verifica a ligação e volta a abrir.</div>`; });
 doSync(false);
