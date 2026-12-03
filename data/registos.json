@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T22:58:57.272Z",
+ "atualizado": "2026-12-03T20:26:07.595Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -236,6 +236,21 @@
    "notas": "Fiz 20 min de rolo ",
    "feito": false,
    "updatedAt": "2026-12-02T22:58:54.222Z"
+  },
+  "2026-12-03": {
+   "d": "2026-12-03",
+   "sessao": "B",
+   "titulo": "Força B",
+   "ex": {},
+   "aq": {
+    "0": true
+   },
+   "arr": {},
+   "cardio": {},
+   "lombar": null,
+   "notas": "",
+   "feito": false,
+   "updatedAt": "2026-12-03T20:26:04.732Z"
   }
  }
 }
