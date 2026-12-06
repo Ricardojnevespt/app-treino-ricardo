@@ -163,14 +163,22 @@
     "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
     "dur": "15-20 min",
     "alvo": "140-150 bpm · antes do balneário"
-   }
+   },
+   "lembretes": [
+    "⚖️ Pesa-te ao acordar.",
+    "🏋️ Força A às 10h00 (feriado) + Z2 15-20 min a seguir."
+   ]
   },
   {
    "d": "2026-12-09",
    "tipo": "livre",
    "titulo": "Livre",
    "pesagem": true,
-   "nota": "Medição postural mínima às 20h00 (5 min), descalço: foto de perfil para Treino/Postura/ no Drive + nuca-parede em cm."
+   "nota": "Medição postural mínima às 20h00 (5 min), descalço: foto de perfil para Treino/Postura/ no Drive + nuca-parede em cm.",
+   "lembretes": [
+    "⚖️ Pesa-te ao acordar.",
+    "📏 20h00: foto de perfil (Treino/Postura/ no Drive) + nuca-parede em cm. Descalço, 5 min."
+   ]
   },
   {
    "d": "2026-12-10",
@@ -287,13 +295,19 @@
      "kg": 0,
      "nota": "Corpo · RPE 6: mais devagar, não mais reps. Lombar > 3/10: bird dog 3 × 8/lado"
     }
+   ],
+   "lembretes": [
+    "🏋️ Força B às 17h30. Snack das 16h30 é o pré-treino."
    ]
   },
   {
    "d": "2026-12-11",
    "tipo": "livre",
    "titulo": "Livre",
-   "pesagem": true
+   "pesagem": true,
+   "lembretes": [
+    "⚖️ Pesa-te ao acordar."
+   ]
   },
   {
    "d": "2026-12-12",
@@ -314,7 +328,10 @@
     "5 min a rodar leve",
     "Alongamento dos flexores da anca"
    ],
-   "nota": "Sem intervalos: a aula de domingo já dá o estímulo forte. Se sábado falhar, faz-se no domingo em vez da aula."
+   "nota": "Sem intervalos: a aula de domingo já dá o estímulo forte. Se sábado falhar, faz-se no domingo em vez da aula.",
+   "lembretes": [
+    "🚴 Z2 longa 60 min de manhã, 140-150 bpm. DuoResp à mão."
+   ]
   },
   {
    "d": "2026-12-13",
@@ -404,7 +421,21 @@
     "dur": "~45-50 min",
     "alvo": "Bebe 500 ml entre a aula e a força"
    },
-   "nota": "Aula primeiro (é a hora dela), depois a C. Sem aula nesse domingo: faz a C igual e acrescenta leg curl 3 × 10-12 a 35 no início."
+   "nota": "Aula primeiro (é a hora dela), depois a C. Sem aula nesse domingo: faz a C igual e acrescenta leg curl 3 × 10-12 a 35 no início.",
+   "lembretes": [
+    "🚴 Aula de cycling às 10h00, depois a C. 500 ml de água entre as duas.",
+    "📊 Depois: escreve «analise semanal»."
+   ]
+  }
+ ],
+ "peso": {
+  "aviso": 78.0,
+  "baixo": 75.0
+ },
+ "alertas": [
+  {
+   "nivel": "info",
+   "texto": "Teto RPE 9 em tudo: se a última rep é a que não sai, a série acabou uma rep antes."
   }
  ]
 }
