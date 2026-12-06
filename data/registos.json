@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T09:46:24.843Z",
+ "atualizado": "2026-12-06T09:48:00.693Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -546,6 +546,11 @@
        "reps": 8,
        "kg": 10,
        "rpe": 9
+      },
+      {
+       "reps": 8,
+       "kg": 10,
+       "rpe": 9
       }
      ]
     }
@@ -558,7 +563,7 @@
    "lombar": 0,
    "notas": "Fui fazer a aula de cycling ",
    "feito": false,
-   "updatedAt": "2026-12-06T09:46:21.939Z",
+   "updatedAt": "2026-12-06T09:47:57.757Z",
    "caibras": "N"
   }
  }
