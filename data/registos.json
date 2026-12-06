@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T09:48:00.693Z",
+ "atualizado": "2026-12-06T09:49:20.091Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -553,6 +553,16 @@
        "rpe": 9
       }
      ]
+    },
+    "triceps@8b": {
+     "nome": "Tríceps na polia, corda",
+     "sets": [
+      {
+       "reps": 10,
+       "kg": 20,
+       "rpe": 9
+      }
+     ]
     }
    },
    "aq": {
@@ -563,7 +573,7 @@
    "lombar": 0,
    "notas": "Fui fazer a aula de cycling ",
    "feito": false,
-   "updatedAt": "2026-12-06T09:47:57.757Z",
+   "updatedAt": "2026-12-06T09:49:17.268Z",
    "caibras": "N"
   }
  }
