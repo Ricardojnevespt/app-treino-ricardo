@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T21:22:13.782Z",
+ "atualizado": "2026-12-06T09:09:39.077Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -453,6 +453,21 @@
    "feito": true,
    "updatedAt": "2026-12-03T21:22:10.869Z",
    "caibras": "N"
+  },
+  "2026-12-06": {
+   "d": "2026-12-06",
+   "sessao": "C",
+   "titulo": "Força C",
+   "ex": {},
+   "aq": {
+    "0": true
+   },
+   "arr": {},
+   "cardio": {},
+   "lombar": null,
+   "notas": "",
+   "feito": false,
+   "updatedAt": "2026-12-06T09:09:36.251Z"
   }
  }
 }
