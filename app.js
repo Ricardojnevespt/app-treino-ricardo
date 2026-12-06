@@ -211,6 +211,7 @@ function viewHoje(m) {
 
   let html = `<div class="strip">${strip}</div>`;
   if (!S.cfg.token) html += `<a class="card hint w" href="#ajustes" style="text-decoration:none">Os registos estão só neste telemóvel. Liga a sincronização com o GitHub em Ajustes para não os perderes.</a>`;
+  html += alertasCard(dia);
   const l = logFor(dia.d);
   const chips = [];
   if (dia.local) chips.push(`<span class="chip">${esc(dia.local)}</span>`);
@@ -408,6 +409,36 @@ function bindCardOnly(card, dia) {
 }
 
 // ----- Semana
+// ----- Alertas e lembretes (substituem o Google Calendar desde 6 Dez)
+function daysBetween(a, b) { return Math.round((parseD(b) - parseD(a)) / 86400000); }
+function alertasLista(dia) {
+  const out = [], t = today(), P = S.plano.peso || {};
+  // do plano: alertas gerais da semana (opcionalmente com data)
+  (S.plano.alertas || []).forEach((a) => { if (!a.d || a.d === dia.d) out.push({ n: a.nivel || "info", txt: a.texto }); });
+  // lembretes do dia escolhido
+  (dia.lembretes || []).forEach((txt) => out.push({ n: "lembrete", txt }));
+  if (dia.pesagem && !(dia.lembretes || []).some((x) => /pes/i.test(x))) out.push({ n: "lembrete", txt: "⚖️ Pesa-te ao acordar (relatório para Treino/ no Drive)." });
+  // FC de repouso
+  const g = (S.hist?.garmin || []).filter((r) => r.fcr != null);
+  if (g.length && g[g.length - 1].fcr >= 72) out.push({ n: "alerta", txt: `FC de repouso (média 7 d) a ${fmtN(g[g.length - 1].fcr, 0)} bpm em ${fmtD(g[g.length - 1].d)}: Zona 2 leve em casa em vez do ginásio.` });
+  // peso: seguimento
+  const b = (S.hist?.balanca || []).filter((r) => r.peso != null);
+  if (b.length) {
+    const last = b[b.length - 1], dias = daysBetween(last.d, t);
+    if (dias >= 5) out.push({ n: "aviso", txt: `Última pesagem há ${dias} dias (${fmtD(last.d)}). Pesa-te na próxima manhã.` });
+    const u3 = b.slice(-3), m3 = u3.reduce((x, r) => x + r.peso, 0) / u3.length;
+    if (P.aviso != null && m3 >= P.aviso) out.push({ n: "aviso", txt: `Peso: média das últimas ${u3.length} pesagens ${fmtN(m3, 1)} kg (limite de aviso ${fmtN(P.aviso, 1)}).` });
+    else if (P.baixo != null && m3 <= P.baixo) out.push({ n: "aviso", txt: `Peso: média das últimas ${u3.length} pesagens ${fmtN(m3, 1)} kg, abaixo de ${fmtN(P.baixo, 1)}. Não forces o défice.` });
+  }
+  return out;
+}
+function alertasCard(dia) {
+  const a = alertasLista(dia); if (!a.length) return "";
+  const cls = { alerta: "r", aviso: "w", lembrete: "b", info: "" };
+  const lab = { alerta: "alerta", aviso: "aviso", lembrete: "lembrete", info: "nota" };
+  return `<section class="card"><div class="sec-h"><h3>Alertas e lembretes</h3><span class="chip ${a.some((x) => x.n === "alerta") ? "r" : a.some((x) => x.n === "aviso") ? "w" : "b"}">${a.length}</span></div>
+    <ul class="list">${a.map((x) => `<li><span class="chip ${cls[x.n] || ""}">${lab[x.n] || x.n}</span> ${esc(x.txt)}</li>`).join("")}</ul></section>`;
+}
 function viewSemana(m) {
   const t = today();
   const rows = S.plano.dias.map((d) => {
