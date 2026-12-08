@@ -17,6 +17,8 @@ const NOMES = {
   reverse_fly: "Reverse fly (reverse flight)", triceps: "Tríceps corda", pallof: "Pallof press", goblet: "Goblet",
   gemeos: "Gémeos", leg_ext: "Leg extension", leg_curl: "Leg curl sentado", suitcase: "Suitcase carry",
   landmine: "Landmine press", hiperext: "Hiperextensão 45°", step_up: "Step-up", pushup_plus: "Push-up plus", peck_deck: "Crucifixo (peck deck)", curl_biceps: "Curl de bíceps",
+  bulgaro_casa: "Búlgaro (casa)", supino_incl_casa: "Supino inclinado halteres (casa)", rdl_casa: "Peso morto romeno (casa)",
+  crucifixo_casa: "Crucifixo halteres (casa)", remada_uni_casa: "Remada unilateral (casa)", leg_curl_bola: "Leg curl na bola", prancha_bola: "Prancha na bola",
 };
 const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
