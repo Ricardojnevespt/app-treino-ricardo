@@ -1,7 +1,7 @@
 {
- "semana": "2026-12-06",
- "titulo": "Semana de 7 a 13 Dez · Fase 2",
- "estado": "Aprovada a 6 Dez. Teto RPE 9 em tudo; domingo = aula de cycling + C de tronco. 84 séries (A 30 · B 33 · C 21).",
+ "semana": "2026-12-13",
+ "titulo": "Semana de 14 a 20 Dez · Fase 2",
+ "estado": "Aprovada a 13 Dez. Sem treino a 16 e 17 (aniversários). Sexta 18 de férias: B longa + Z2. Teto RPE 9 em tudo. 84 séries (A 30 · B 33 · C 21).",
  "regras": [
   "Compostos a RPE 8 (2 na reserva). Isolamento até RPE 9. Teto RPE 9 em tudo: nunca RPE 10 (é falha). A série acaba uma rep antes da que não sai.",
   "Hip thrust, goblet e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
@@ -33,141 +33,166 @@
  },
  "dias": [
   {
-   "d": "2026-12-07",
+   "d": "2026-12-14",
    "tipo": "opcional",
    "titulo": "Livre",
    "local": "casa",
    "cardio": {
-    "nome": "Zona 2 em casa (opcional, se estiveres livre)",
+    "nome": "Zona 2 em casa (opcional)",
     "dur": "45 min",
     "alvo": "140-150 bpm · Suito ERG 95-105 W"
    }
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-15",
    "tipo": "forca",
    "id": "A",
-   "titulo": "Força A (casa)",
-   "foco": "anca + empurrar + puxar · halteres",
-   "series": 21,
-   "local": "Casa · feriado (ginásio fechado)",
-   "duracao": "~50 min (+10 de rolo opcional)",
+   "titulo": "Força A",
+   "foco": "puxar + anca + empurrar",
+   "series": 30,
+   "local": "Base 519 · 17h30",
+   "duracao": "~95 min + 15 min Z2",
    "pesagem": true,
    "exercicios": [
     {
      "n": "1",
-     "k": "bulgaro_casa",
-     "nome": "Agachamento búlgaro",
-     "maq": "halteres + pé de trás no banco",
-     "sr": "3 × 10-12/perna",
-     "ult": "novo",
-     "kg": 14,
-     "un": "kg/halter",
-     "nota": "Substitui a prensa. Se 14 for leve: 3 s a descer + 1 s de pausa em baixo",
-     "novo": true
+     "k": "remada_baixa",
+     "nome": "Remada baixa, pega neutra",
+     "maq": "polia baixa",
+     "sr": "3 × 10-12",
+     "ult": "60 (10·10·8, última RPE 10)",
+     "kg": 60,
+     "nota": "Sem passar de RPE 9"
     },
     {
      "n": "2",
-     "k": "supino_incl_casa",
-     "nome": "Supino inclinado com halteres",
-     "maq": "banco regulável inclinado",
+     "k": "puxada",
+     "nome": "Puxada alta, pega neutra",
+     "maq": "polia alta",
      "sr": "3 × 10-12",
-     "ult": "novo",
-     "kg": 12,
-     "un": "kg/halter",
-     "nota": "12-14 kg. 3 s a descer",
-     "novo": true
+     "ult": "45 (10·9·10 @8-9)",
+     "kg": 45,
+     "nota": "12 em todas → 47,5"
     },
     {
      "n": "3",
-     "k": "rdl_casa",
-     "nome": "Peso morto romeno",
-     "maq": "halteres",
-     "sr": "3 × 10-12",
-     "ult": "novo",
-     "kg": 14,
-     "un": "kg/halter",
-     "nota": "3 s a descer, costas neutras. Lombar > 3/10: RPE 6",
-     "novo": true
+     "k": "hip_thrust",
+     "nome": "Hip thrust",
+     "maq": "máquina de glúteos",
+     "sr": "3 × 10",
+     "ult": "70 (12·10·12 @8)",
+     "kg": 75,
+     "nota": "⬆️ Nunca além de 2 na reserva"
     },
     {
      "n": "4",
-     "k": "crucifixo_casa",
-     "nome": "Crucifixo no banco",
-     "maq": "halteres, banco plano",
+     "k": "prensa",
+     "nome": "Prensa",
+     "maq": "45°",
+     "sr": "3 × 12",
+     "ult": "160 (10·11·12 @8)",
+     "kg": 160,
+     "nota": "2 na reserva"
+    },
+    {
+     "n": "4b",
+     "k": "leg_ext",
+     "nome": "Extensão de pernas",
+     "maq": "máquina",
      "sr": "3 × 10-12",
-     "ult": "novo",
-     "kg": 7,
-     "un": "kg/halter",
-     "nota": "6-8 kg (só discos na barra ou barra quase vazia)",
-     "novo": true
+     "ult": "35 (12·12·12 @8)",
+     "kg": 40,
+     "nota": "⬆️"
+    },
+    {
+     "n": "4c",
+     "k": "step_up",
+     "nome": "Step-up",
+     "maq": "plyo box 51 cm",
+     "sr": "3 × 8/lado",
+     "ult": "corpo (22 Nov)",
+     "kg": 0,
+     "nota": "Halteres 6 kg se for fácil"
     },
     {
      "n": "5",
-     "k": "remada_uni_casa",
-     "nome": "Remada unilateral",
-     "maq": "halter, apoiado no banco",
-     "sr": "3 × 10-12/lado",
-     "ult": "novo",
-     "kg": 14,
-     "un": "kg/halter",
-     "nota": "12-14 kg. Pausa de 1 s em cima",
-     "novo": true
-    },
-    {
-     "n": "6",
-     "k": "leg_curl_bola",
-     "nome": "Leg curl na bola suíça",
-     "maq": "bola suíça",
+     "k": "supino_incl",
+     "nome": "Supino inclinado",
+     "maq": "Panatta",
      "sr": "3 × 10-12",
-     "ult": "novo",
-     "kg": 0,
-     "nota": "Anca em cima durante toda a série. Fácil demais: uma perna de cada vez",
-     "novo": true
+     "ult": "15 /lado (8·8·8 @9)",
+     "kg": 15,
+     "nota": "Chegar às 10",
+     "un": "kg/lado"
     },
     {
-     "n": "7",
-     "k": "prancha_bola",
-     "nome": "Prancha com antebraços na bola",
-     "maq": "bola suíça",
-     "sr": "3 × 30-40 s",
-     "ult": "novo",
-     "kg": 0,
-     "nota": "Regista os segundos nas reps",
-     "novo": true
+     "n": "5b",
+     "k": "peck_deck",
+     "nome": "Crucifixo",
+     "maq": "peck deck",
+     "sr": "3 × 10-12",
+     "ult": "25 · 35 · 30 (35 a RPE 10)",
+     "kg": 30,
+     "nota": "30 nas três"
+    },
+    {
+     "n": "6a",
+     "k": "elev_lat_halt",
+     "nome": "Elevação lateral",
+     "maq": "halteres",
+     "sr": "3 × 12-15",
+     "ult": "6 (12·12·12 @8)",
+     "kg": 6,
+     "nota": "Chegar às 15",
+     "ss": "6b"
+    },
+    {
+     "n": "6b",
+     "k": "pallof",
+     "nome": "Pallof press",
+     "maq": "multi-polia",
+     "sr": "3 × 10/lado",
+     "ult": "25 (10·10·10 @8)",
+     "kg": 27.5,
+     "nota": "⬆️ Superset com a 6a. Se a polia só sobe de 5 em 5: 25 × 12/lado",
+     "ss": "6a"
     }
    ],
    "cardio": {
-    "nome": "Zona 2 no rolo, a seguir à força (opcional, para puxar mais)",
-    "dur": "10 min",
-    "alvo": "140-150 bpm · Suito ERG 95-105 W"
+    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
+    "dur": "15 min",
+    "alvo": "140-150 bpm · antes do balneário"
    },
    "lembretes": [
     "⚖️ Pesa-te ao acordar.",
-    "🏠 Ginásio fechado (feriado): Força A em casa com halteres + 10 min de rolo opcional."
-   ],
-   "nota": "Halteres: até 12 kg de discos + barra de 2 kg em cada um (máx. 14 kg). 3 × 10-12, RPE máx. 9, nunca à falha. Descanso 60-90 s. Aquecimento no rolo em vez da elíptica."
-  },
-  {
-   "d": "2026-12-09",
-   "tipo": "livre",
-   "titulo": "Livre",
-   "pesagem": true,
-   "nota": "Medição postural mínima às 20h00 (5 min), descalço: foto de perfil para Treino/Postura/ no Drive + nuca-parede em cm.",
-   "lembretes": [
-    "⚖️ Pesa-te ao acordar.",
-    "📏 20h00: foto de perfil (Treino/Postura/ no Drive) + nuca-parede em cm. Descalço, 5 min."
+    "🏋️ Força A às 17h30 + 15 min de Z2. Snack das 16h30 é o pré-treino."
    ]
   },
   {
-   "d": "2026-12-10",
+   "d": "2026-12-16",
+   "tipo": "livre",
+   "titulo": "Livre · aniversário da tua mulher",
+   "nota": "Dia de festa, sem treino."
+  },
+  {
+   "d": "2026-12-17",
+   "tipo": "livre",
+   "titulo": "Livre · o teu aniversário 🎂",
+   "pesagem": true,
+   "nota": "Sem treino. Parabéns!",
+   "lembretes": [
+    "⚖️ Pesa-te ao acordar."
+   ]
+  },
+  {
+   "d": "2026-12-18",
    "tipo": "forca",
    "id": "B",
    "titulo": "Força B",
    "foco": "puxar + joelho + isquios + carry",
    "series": 33,
-   "local": "Base 519 · 17h30",
-   "duracao": "~80 min",
+   "local": "Base 519 · de manhã (férias)",
+   "duracao": "~80 min + 30 min Z2",
    "exercicios": [
     {
      "n": "1",
@@ -276,20 +301,17 @@
     }
    ],
    "lembretes": [
-    "🏋️ Força B às 17h30. Snack das 16h30 é o pré-treino."
-   ]
+    "🏋️ Férias: Força B de manhã + 30 min de Z2 (~2 h). Leva 750 ml de água."
+   ],
+   "cardio": {
+    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
+    "dur": "30 min",
+    "alvo": "140-150 bpm, teto 155"
+   },
+   "nota": "Sessão forte e longa do dia de férias. Mesmas cargas de 10 Dez (não foi feita). Tríceps + curl: se o superset ficar muito duro, séries normais."
   },
   {
-   "d": "2026-12-11",
-   "tipo": "livre",
-   "titulo": "Livre",
-   "pesagem": true,
-   "lembretes": [
-    "⚖️ Pesa-te ao acordar."
-   ]
-  },
-  {
-   "d": "2026-12-12",
+   "d": "2026-12-19",
    "tipo": "bike",
    "id": "Z2",
    "titulo": "Zona 2 longa",
@@ -307,13 +329,15 @@
     "5 min a rodar leve",
     "Alongamento dos flexores da anca"
    ],
-   "nota": "Sem intervalos: a aula de domingo já dá o estímulo forte. Se sábado falhar, faz-se no domingo em vez da aula.",
+   "nota": "Sem intervalos: a aula de domingo dá o estímulo forte. A FC manda: acima de 150 baixa os watts. Se sábado falhar, faz-se no domingo em vez da aula.",
    "lembretes": [
-    "🚴 Z2 longa 60 min de manhã, 140-150 bpm. DuoResp à mão."
-   ]
+    "⚖️ Pesa-te ao acordar.",
+    "🚴 Z2 longa 60 min, 140-150 bpm, teto 155 (está no Garmin). DuoResp à mão."
+   ],
+   "pesagem": true
   },
   {
-   "d": "2026-12-13",
+   "d": "2026-12-20",
    "tipo": "forca",
    "id": "C",
    "titulo": "Aula de cycling + Força C de tronco",
@@ -415,6 +439,10 @@
   {
    "nivel": "info",
    "texto": "Teto RPE 9 em tudo: se a última rep é a que não sai, a série acabou uma rep antes."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Peso a subir: 76,8 → 78,2 kg desde 17 Nov e sem pesagem desde 4 Dez. Pesa-te ter, qui e sáb ao acordar."
   }
  ]
 }
