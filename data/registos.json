@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:50:42.395Z",
+ "atualizado": "2026-12-19T10:52:33.308Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -674,8 +674,8 @@
    "cardio": {},
    "lombar": null,
    "notas": "",
-   "feito": false,
-   "updatedAt": "2026-12-19T10:50:39.563Z"
+   "feito": true,
+   "updatedAt": "2026-12-19T10:52:30.369Z"
   }
  }
 }
