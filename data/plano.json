@@ -1,7 +1,7 @@
 {
  "semana": "2026-12-13",
  "titulo": "Semana de 14 a 20 Dez · Fase 2",
- "estado": "Aprovada a 13 Dez. Sem treino a 16 e 17 (aniversários). Sexta 18 de férias: B longa + Z2. Teto RPE 9 em tudo. 84 séries (A 30 · B 33 · C 21).",
+ "estado": "Aprovada a 13 Dez. Sem treino a 16 e 17 (aniversários). Sexta 18 de férias: B longa + Z2. Teto RPE 9 em tudo. 84 séries (A 30 · B 33 · C 21). Atualizado a 19 Dez: sábado Força A de regresso (RPE 8), domingo Z2 longa no rolo.",
  "regras": [
   "Compostos a RPE 8 (2 na reserva). Isolamento até RPE 9. Teto RPE 9 em tudo: nunca RPE 10 (é falha). A série acaba uma rep antes da que não sai.",
   "Hip thrust, goblet e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
@@ -312,14 +312,110 @@
   },
   {
    "d": "2026-12-19",
+   "tipo": "forca",
+   "id": "A",
+   "titulo": "Força A · regresso",
+   "foco": "puxar + anca + empurrar",
+   "series": 21,
+   "local": "Base 519 · de manhã (férias)",
+   "duracao": "~70 min + 15-20 min Z2",
+   "pesagem": true,
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "remada_baixa",
+     "nome": "Remada baixa, pega neutra",
+     "maq": "polia baixa",
+     "sr": "3 × 10-12",
+     "ult": "60 (10·10·8, última RPE 10)",
+     "kg": 60,
+     "nota": "RPE 8: se a 3.ª ficar dura, baixa para 55"
+    },
+    {
+     "n": "2",
+     "k": "puxada",
+     "nome": "Puxada alta, pega neutra",
+     "maq": "polia alta",
+     "sr": "3 × 10-12",
+     "ult": "45 (10·9·10 @8-9)",
+     "kg": 45,
+     "nota": "RPE 8"
+    },
+    {
+     "n": "3",
+     "k": "hip_thrust",
+     "nome": "Hip thrust",
+     "maq": "máquina de glúteos",
+     "sr": "3 × 10",
+     "ult": "70 (12·10·12 @8)",
+     "kg": 70,
+     "nota": "RPE 8 · nunca além de 2 na reserva"
+    },
+    {
+     "n": "4",
+     "k": "prensa",
+     "nome": "Prensa",
+     "maq": "45°",
+     "sr": "3 × 12",
+     "ult": "160 (10·11·12 @8)",
+     "kg": 140,
+     "nota": "140 hoje (regresso) · 2 na reserva"
+    },
+    {
+     "n": "5",
+     "k": "supino_incl",
+     "nome": "Supino inclinado",
+     "maq": "Panatta",
+     "sr": "3 × 10-12",
+     "ult": "15 /lado (8·8·8 @9)",
+     "kg": 15,
+     "nota": "RPE 8",
+     "un": "kg/lado"
+    },
+    {
+     "n": "6a",
+     "k": "elev_lat_halt",
+     "nome": "Elevação lateral",
+     "maq": "halteres",
+     "sr": "3 × 12-15",
+     "ult": "6 (12·12·12 @8)",
+     "kg": 6,
+     "nota": "RPE 8 · superset com a 6b",
+     "ss": "6b"
+    },
+    {
+     "n": "6b",
+     "k": "pallof",
+     "nome": "Pallof press",
+     "maq": "multi-polia",
+     "sr": "3 × 10/lado",
+     "ult": "25 (10·10·10 @8)",
+     "kg": 25,
+     "nota": "Superset com a 6a",
+     "ss": "6a"
+    }
+   ],
+   "cardio": {
+    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
+    "dur": "15-20 min",
+    "alvo": "140-150 bpm, teto 155"
+   },
+   "nota": "Primeira sessão depois de ~10 dias parado: cargas habituais mas teto RPE 8 em tudo (2 na reserva). Sem leg ext, step-up e crucifixo hoje.",
+   "lembretes": [
+    "⚖️ Pesa-te ao acordar.",
+    "🏋️ Força A de regresso: teto RPE 8 em tudo. Depois 15-20 min de Z2."
+   ]
+  },
+  {
+   "d": "2026-12-20",
    "tipo": "bike",
    "id": "Z2",
    "titulo": "Zona 2 longa",
-   "local": "casa",
-   "duracao": "60 min",
+   "local": "casa · rolo",
+   "duracao": "60-75 min",
    "blocos": [
     "5 min a aquecer",
-    "50 min a 140-150 bpm (Suito ERG 95-105 W; a FC manda)",
+    "50-65 min a 140-150 bpm (Suito ERG 95-105 W; a FC manda)",
     "5 min a arrefecer"
    ],
    "aquecimento": [
@@ -329,104 +425,9 @@
     "5 min a rodar leve",
     "Alongamento dos flexores da anca"
    ],
-   "nota": "Sem intervalos: a aula de domingo dá o estímulo forte. A FC manda: acima de 150 baixa os watts. Se sábado falhar, faz-se no domingo em vez da aula.",
+   "nota": "Sem intervalos. A FC manda: acima de 150 baixa os watts.",
    "lembretes": [
-    "⚖️ Pesa-te ao acordar.",
-    "🚴 Z2 longa 60 min, 140-150 bpm, teto 155 (está no Garmin). DuoResp à mão."
-   ],
-   "pesagem": true
-  },
-  {
-   "d": "2026-12-20",
-   "tipo": "forca",
-   "id": "C",
-   "titulo": "Aula de cycling + Força C de tronco",
-   "foco": "empurrar + ombro e braços",
-   "series": 21,
-   "local": "Base 519",
-   "duracao": "~50 + 50 min",
-   "exercicios": [
-    {
-     "n": "1",
-     "k": "supino_plano",
-     "nome": "Supino plano",
-     "maq": "Panatta",
-     "sr": "3 × 10-12",
-     "ult": "15 (12·12 @8) · 20 (8 @10)",
-     "kg": 17.5,
-     "nota": "⬆️",
-     "un": "kg/lado"
-    },
-    {
-     "n": "2",
-     "k": "landmine",
-     "nome": "Landmine press",
-     "maq": "barra no canto do rack",
-     "sr": "3 × 8-10/lado",
-     "ult": "barra + 10 (10·10·8, última RPE 10)",
-     "kg": 10,
-     "nota": "Sem RPE 10",
-     "un": "kg + barra"
-    },
-    {
-     "n": "3",
-     "k": "reverse_fly",
-     "nome": "Reverse fly",
-     "maq": "máquina reverse flight",
-     "sr": "3 × 12-15",
-     "ult": "20 (10·8 @9, 2 séries)",
-     "kg": 20,
-     "nota": "Ombros em baixo; 3 séries"
-    },
-    {
-     "n": "4",
-     "k": "elev_lat_maq",
-     "nome": "Elevação lateral",
-     "maq": "máquina deltoid raise",
-     "sr": "3 × 12-15",
-     "ult": "10 (12·12·12 @8-9)",
-     "kg": 10,
-     "nota": "Chegar às 15"
-    },
-    {
-     "n": "5",
-     "k": "curl_martelo",
-     "nome": "Curl martelo",
-     "maq": "halteres",
-     "sr": "3 × 10-12",
-     "ult": "10 (10·8·8 @9)",
-     "kg": 10,
-     "nota": "Séries normais, sem superset"
-    },
-    {
-     "n": "6",
-     "k": "triceps",
-     "nome": "Tríceps na polia, corda",
-     "maq": "multi-polia",
-     "sr": "3 × 12",
-     "ult": "20 (10·12·12 @9)",
-     "kg": 20,
-     "nota": "Séries normais, sem superset"
-    },
-    {
-     "n": "7",
-     "k": "pushup_plus",
-     "nome": "Push-up plus + dead bug",
-     "maq": "banco",
-     "sr": "3 × 10 + 3 × 8/lado",
-     "ult": "não feito",
-     "kg": 0,
-     "nota": "Superset"
-    }
-   ],
-   "cardio": {
-    "nome": "Aula de cycling, antes da força",
-    "dur": "~45-50 min",
-    "alvo": "Bebe 500 ml entre a aula e a força"
-   },
-   "nota": "Aula primeiro (é a hora dela), depois a C. Sem aula nesse domingo: faz a C igual e acrescenta leg curl 3 × 10-12 a 35 no início.",
-   "lembretes": [
-    "🚴 Aula de cycling às 10h00, depois a C. 500 ml de água entre as duas.",
+    "🚴 Z2 longa no rolo, 140-150 bpm, teto 155. DuoResp à mão.",
     "📊 Depois: escreve «analise semanal»."
    ]
   }
