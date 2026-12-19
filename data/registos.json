@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:34:23.042Z",
+ "atualizado": "2026-12-19T10:35:18.059Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -610,6 +610,16 @@
        "rpe": 8
       }
      ]
+    },
+    "puxada@2": {
+     "nome": "Puxada alta, pega neutra",
+     "sets": [
+      {
+       "reps": 9,
+       "kg": 45,
+       "rpe": 8
+      }
+     ]
     }
    },
    "aq": {},
@@ -618,7 +628,7 @@
    "lombar": null,
    "notas": "",
    "feito": false,
-   "updatedAt": "2026-12-19T10:34:20.225Z"
+   "updatedAt": "2026-12-19T10:35:15.220Z"
   }
  }
 }
