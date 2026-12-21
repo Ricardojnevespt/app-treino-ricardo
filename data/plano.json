@@ -1,7 +1,7 @@
 {
- "semana": "2026-12-13",
- "titulo": "Semana de 14 a 20 Dez · Fase 2",
- "estado": "Aprovada a 13 Dez. Sem treino a 16 e 17 (aniversários). Sexta 18 de férias: B longa + Z2. Teto RPE 9 em tudo. 84 séries (A 30 · B 33 · C 21). Atualizado a 19 Dez: sábado Força A de regresso (RPE 8), domingo Z2 longa no rolo.",
+ "semana": "2026-12-20",
+ "titulo": "Semana de 21 a 27 Dez · Fase 2 · férias",
+ "estado": "Aprovada a 21 Dez. Regresso depois de uma semana quase parada: seg B (RPE 8), ter C de tronco, qua A completa, cada uma com Z2. 24 Z2 leve opcional, 25 nada, 26 Z2 longa 75 min, 27 aula + C. 105 séries (B 33 · C 21 · A 30 · C 21).",
  "regras": [
   "Compostos a RPE 8 (2 na reserva). Isolamento até RPE 9. Teto RPE 9 em tudo: nunca RPE 10 (é falha). A série acaba uma rep antes da que não sai.",
   "Hip thrust, goblet e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
@@ -33,166 +33,14 @@
  },
  "dias": [
   {
-   "d": "2026-12-14",
-   "tipo": "opcional",
-   "titulo": "Livre",
-   "local": "casa",
-   "cardio": {
-    "nome": "Zona 2 em casa (opcional)",
-    "dur": "45 min",
-    "alvo": "140-150 bpm · Suito ERG 95-105 W"
-   }
-  },
-  {
-   "d": "2026-12-15",
-   "tipo": "forca",
-   "id": "A",
-   "titulo": "Força A",
-   "foco": "puxar + anca + empurrar",
-   "series": 30,
-   "local": "Base 519 · 17h30",
-   "duracao": "~95 min + 15 min Z2",
-   "pesagem": true,
-   "exercicios": [
-    {
-     "n": "1",
-     "k": "remada_baixa",
-     "nome": "Remada baixa, pega neutra",
-     "maq": "polia baixa",
-     "sr": "3 × 10-12",
-     "ult": "60 (10·10·8, última RPE 10)",
-     "kg": 60,
-     "nota": "Sem passar de RPE 9"
-    },
-    {
-     "n": "2",
-     "k": "puxada",
-     "nome": "Puxada alta, pega neutra",
-     "maq": "polia alta",
-     "sr": "3 × 10-12",
-     "ult": "45 (10·9·10 @8-9)",
-     "kg": 45,
-     "nota": "12 em todas → 47,5"
-    },
-    {
-     "n": "3",
-     "k": "hip_thrust",
-     "nome": "Hip thrust",
-     "maq": "máquina de glúteos",
-     "sr": "3 × 10",
-     "ult": "70 (12·10·12 @8)",
-     "kg": 75,
-     "nota": "⬆️ Nunca além de 2 na reserva"
-    },
-    {
-     "n": "4",
-     "k": "prensa",
-     "nome": "Prensa",
-     "maq": "45°",
-     "sr": "3 × 12",
-     "ult": "160 (10·11·12 @8)",
-     "kg": 160,
-     "nota": "2 na reserva"
-    },
-    {
-     "n": "4b",
-     "k": "leg_ext",
-     "nome": "Extensão de pernas",
-     "maq": "máquina",
-     "sr": "3 × 10-12",
-     "ult": "35 (12·12·12 @8)",
-     "kg": 40,
-     "nota": "⬆️"
-    },
-    {
-     "n": "4c",
-     "k": "step_up",
-     "nome": "Step-up",
-     "maq": "plyo box 51 cm",
-     "sr": "3 × 8/lado",
-     "ult": "corpo (22 Nov)",
-     "kg": 0,
-     "nota": "Halteres 6 kg se for fácil"
-    },
-    {
-     "n": "5",
-     "k": "supino_incl",
-     "nome": "Supino inclinado",
-     "maq": "Panatta",
-     "sr": "3 × 10-12",
-     "ult": "15 /lado (8·8·8 @9)",
-     "kg": 15,
-     "nota": "Chegar às 10",
-     "un": "kg/lado"
-    },
-    {
-     "n": "5b",
-     "k": "peck_deck",
-     "nome": "Crucifixo",
-     "maq": "peck deck",
-     "sr": "3 × 10-12",
-     "ult": "25 · 35 · 30 (35 a RPE 10)",
-     "kg": 30,
-     "nota": "30 nas três"
-    },
-    {
-     "n": "6a",
-     "k": "elev_lat_halt",
-     "nome": "Elevação lateral",
-     "maq": "halteres",
-     "sr": "3 × 12-15",
-     "ult": "6 (12·12·12 @8)",
-     "kg": 6,
-     "nota": "Chegar às 15",
-     "ss": "6b"
-    },
-    {
-     "n": "6b",
-     "k": "pallof",
-     "nome": "Pallof press",
-     "maq": "multi-polia",
-     "sr": "3 × 10/lado",
-     "ult": "25 (10·10·10 @8)",
-     "kg": 27.5,
-     "nota": "⬆️ Superset com a 6a. Se a polia só sobe de 5 em 5: 25 × 12/lado",
-     "ss": "6a"
-    }
-   ],
-   "cardio": {
-    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
-    "dur": "15 min",
-    "alvo": "140-150 bpm · antes do balneário"
-   },
-   "lembretes": [
-    "⚖️ Pesa-te ao acordar.",
-    "🏋️ Força A às 17h30 + 15 min de Z2. Snack das 16h30 é o pré-treino."
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "tipo": "livre",
-   "titulo": "Livre · aniversário da tua mulher",
-   "nota": "Dia de festa, sem treino."
-  },
-  {
-   "d": "2026-12-17",
-   "tipo": "livre",
-   "titulo": "Livre · o teu aniversário 🎂",
-   "pesagem": true,
-   "nota": "Sem treino. Parabéns!",
-   "lembretes": [
-    "⚖️ Pesa-te ao acordar."
-   ]
-  },
-  {
-   "d": "2026-12-18",
+   "d": "2026-12-21",
    "tipo": "forca",
    "id": "B",
-   "titulo": "Força B",
+   "titulo": "Força B · regresso",
    "foco": "puxar + joelho + isquios + carry",
    "series": 33,
    "local": "Base 519 · de manhã (férias)",
-   "duracao": "~80 min + 30 min Z2",
+   "duracao": "~80 min + 20 min Z2",
    "exercicios": [
     {
      "n": "1",
@@ -212,8 +60,8 @@
      "maq": "halter, uma mão",
      "sr": "3 × 40 m/lado",
      "ult": "20 (30·40·40 @8)",
-     "kg": 22,
-     "nota": "⬆️ Tronco direito, sem inclinar para o lado do peso"
+     "kg": 20,
+     "nota": "Tronco direito. 40 m nas três antes de subir"
     },
     {
      "n": "3",
@@ -222,8 +70,8 @@
      "maq": "halter",
      "sr": "3 × 10-12",
      "ult": "24 (12·12·12 @8)",
-     "kg": 26,
-     "nota": "⬆️ Nunca além de 2 na reserva. Lombar > 3/10: RPE 6"
+     "kg": 24,
+     "nota": "Nunca além de 2 na reserva. Lombar > 3/10: RPE 6"
     },
     {
      "n": "4",
@@ -254,7 +102,7 @@
      "sr": "3 × 12-15",
      "ult": "6 (12·12·8, última RPE 10)",
      "kg": 6,
-     "nota": "Superset com a 5a. Se a 3.ª cair abaixo de 10, pára aí",
+     "nota": "Superset com a 5a. RPE 8 hoje",
      "ss": "5a"
     },
     {
@@ -265,8 +113,7 @@
      "sr": "3 × 12",
      "ult": "20 (12·8·10 @8-9)",
      "kg": 20,
-     "nota": "",
-     "ss": "6b"
+     "nota": "Séries normais"
     },
     {
      "n": "6b",
@@ -276,8 +123,7 @@
      "sr": "3 × 10-12",
      "ult": "8 (10·10·10 @9)",
      "kg": 8,
-     "nota": "Superset com a 6a. Se ficar muito duro, séries normais",
-     "ss": "6a"
+     "nota": "Séries normais, sem superset"
     },
     {
      "n": "6c",
@@ -301,24 +147,119 @@
     }
    ],
    "lembretes": [
-    "🏋️ Férias: Força B de manhã + 30 min de Z2 (~2 h). Leva 750 ml de água."
+    "⚖️ Pesa-te ao acordar. A última pesagem é de 4 Dez.",
+    "🏋️ Força B de manhã, teto RPE 8. Depois 20 min de Z2."
+   ],
+   "cardio": {
+    "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
+    "dur": "20 min",
+    "alvo": "140-150 bpm, teto 155"
+   },
+   "nota": "A B não se faz desde 3 Dez: cargas de 3 Dez e teto RPE 8 em tudo (2 na reserva). Tríceps e curl em séries normais, sem superset.",
+   "pesagem": true
+  },
+  {
+   "d": "2026-12-22",
+   "tipo": "forca",
+   "id": "C",
+   "titulo": "Força C de tronco",
+   "foco": "empurrar + ombro e braços",
+   "series": 21,
+   "local": "Base 519 · de manhã (férias)",
+   "duracao": "~50 min + 30 min Z2",
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "supino_plano",
+     "nome": "Supino plano",
+     "maq": "Panatta",
+     "sr": "3 × 10-12",
+     "ult": "15 (12·12 @8) · 20 (8 @10), 6 Dez",
+     "kg": 17.5,
+     "nota": "⬆️ 17,5 nas três, RPE 8",
+     "un": "kg/lado"
+    },
+    {
+     "n": "2",
+     "k": "landmine",
+     "nome": "Landmine press",
+     "maq": "barra no canto do rack",
+     "sr": "3 × 8-10/lado",
+     "ult": "barra + 10 (10·10·8, última RPE 10), 6 Dez",
+     "kg": 10,
+     "nota": "Sem RPE 10",
+     "un": "kg + barra"
+    },
+    {
+     "n": "3",
+     "k": "reverse_fly",
+     "nome": "Reverse fly",
+     "maq": "máquina reverse flight",
+     "sr": "3 × 12-15",
+     "ult": "20 (10·8 @9, 2 séries), 6 Dez",
+     "kg": 20,
+     "nota": "Ombros em baixo; 3 séries"
+    },
+    {
+     "n": "4",
+     "k": "elev_lat_maq",
+     "nome": "Elevação lateral",
+     "maq": "máquina deltoid raise",
+     "sr": "3 × 12-15",
+     "ult": "10 (12·12·12 @8-9), 6 Dez",
+     "kg": 10,
+     "nota": "Chegar às 15"
+    },
+    {
+     "n": "5",
+     "k": "curl_martelo",
+     "nome": "Curl martelo",
+     "maq": "halteres",
+     "sr": "3 × 10-12",
+     "ult": "10 (10·8·8 @9), 6 Dez",
+     "kg": 10,
+     "nota": "Séries normais, sem superset"
+    },
+    {
+     "n": "6",
+     "k": "triceps",
+     "nome": "Tríceps na polia, corda",
+     "maq": "multi-polia",
+     "sr": "3 × 12",
+     "ult": "20 (12·10·12 @8-9), 3 Dez",
+     "kg": 20,
+     "nota": "Séries normais"
+    },
+    {
+     "n": "7",
+     "k": "pushup_plus",
+     "nome": "Push-up plus + dead bug",
+     "maq": "banco",
+     "sr": "3 × 10 + 3 × 8/lado",
+     "ult": "não feito",
+     "kg": 0,
+     "nota": "Superset"
+    }
    ],
    "cardio": {
     "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
     "dur": "30 min",
     "alvo": "140-150 bpm, teto 155"
    },
-   "nota": "Sessão forte e longa do dia de férias. Mesmas cargas de 10 Dez (não foi feita). Tríceps + curl: se o superset ficar muito duro, séries normais."
+   "nota": "Dia só de tronco, para as pernas recuperarem entre a B (seg) e a A (qua). Isolamento até RPE 9, compostos RPE 8.",
+   "lembretes": [
+    "🏋️ Força C de tronco + 30 min de Z2. Leva 750 ml de água."
+   ]
   },
   {
-   "d": "2026-12-19",
+   "d": "2026-12-23",
    "tipo": "forca",
    "id": "A",
-   "titulo": "Força A · regresso",
+   "titulo": "Força A",
    "foco": "puxar + anca + empurrar",
-   "series": 21,
+   "series": 30,
    "local": "Base 519 · de manhã (férias)",
-   "duracao": "~70 min + 15-20 min Z2",
+   "duracao": "~95 min + 20 min Z2",
    "pesagem": true,
    "exercicios": [
     {
@@ -327,9 +268,9 @@
      "nome": "Remada baixa, pega neutra",
      "maq": "polia baixa",
      "sr": "3 × 10-12",
-     "ult": "60 (10·10·8, última RPE 10)",
-     "kg": 60,
-     "nota": "RPE 8: se a 3.ª ficar dura, baixa para 55"
+     "ult": "60 (7·8·8 @9-9-8), 19 Dez",
+     "kg": 55,
+     "nota": "Baixa para 55 para chegar às 10-12 a RPE 8"
     },
     {
      "n": "2",
@@ -337,9 +278,9 @@
      "nome": "Puxada alta, pega neutra",
      "maq": "polia alta",
      "sr": "3 × 10-12",
-     "ult": "45 (10·9·10 @8-9)",
+     "ult": "45 (9·10·10 @8), 19 Dez",
      "kg": 45,
-     "nota": "RPE 8"
+     "nota": "12 em todas → 47,5"
     },
     {
      "n": "3",
@@ -347,9 +288,9 @@
      "nome": "Hip thrust",
      "maq": "máquina de glúteos",
      "sr": "3 × 10",
-     "ult": "70 (12·10·12 @8)",
+     "ult": "70 (10·10·10), 19 Dez",
      "kg": 70,
-     "nota": "RPE 8 · nunca além de 2 na reserva"
+     "nota": "Nunca além de 2 na reserva. As 3 a RPE ≤ 8 → próxima 75"
     },
     {
      "n": "4",
@@ -357,9 +298,29 @@
      "nome": "Prensa",
      "maq": "45°",
      "sr": "3 × 12",
-     "ult": "160 (10·11·12 @8)",
+     "ult": "120 (12·12·12 @8), 19 Dez",
      "kg": 140,
-     "nota": "140 hoje (regresso) · 2 na reserva"
+     "nota": "⬆️ 2 na reserva"
+    },
+    {
+     "n": "4b",
+     "k": "leg_ext",
+     "nome": "Extensão de pernas",
+     "maq": "máquina",
+     "sr": "3 × 10-12",
+     "ult": "35 (12·12·12 @8), 30 Nov",
+     "kg": 35,
+     "nota": "Regresso: 35. 12 em todas a RPE ≤ 8 → 40"
+    },
+    {
+     "n": "4c",
+     "k": "step_up",
+     "nome": "Step-up",
+     "maq": "plyo box 51 cm",
+     "sr": "3 × 8/lado",
+     "ult": "corpo (22 Nov)",
+     "kg": 0,
+     "nota": "Halteres 6 kg se for fácil"
     },
     {
      "n": "5",
@@ -367,10 +328,20 @@
      "nome": "Supino inclinado",
      "maq": "Panatta",
      "sr": "3 × 10-12",
-     "ult": "15 /lado (8·8·8 @9)",
+     "ult": "15 /lado (8·8·8 @9), 30 Nov",
      "kg": 15,
-     "nota": "RPE 8",
+     "nota": "Chegar às 10",
      "un": "kg/lado"
+    },
+    {
+     "n": "5b",
+     "k": "peck_deck",
+     "nome": "Crucifixo",
+     "maq": "peck deck",
+     "sr": "3 × 10-12",
+     "ult": "25 · 35 · 30 (35 a RPE 10), 30 Nov",
+     "kg": 30,
+     "nota": "30 nas três"
     },
     {
      "n": "6a",
@@ -378,9 +349,9 @@
      "nome": "Elevação lateral",
      "maq": "halteres",
      "sr": "3 × 12-15",
-     "ult": "6 (12·12·12 @8)",
+     "ult": "6 (12·12·12 @8), 30 Nov",
      "kg": 6,
-     "nota": "RPE 8 · superset com a 6b",
+     "nota": "Chegar às 15",
      "ss": "6b"
     },
     {
@@ -389,33 +360,51 @@
      "nome": "Pallof press",
      "maq": "multi-polia",
      "sr": "3 × 10/lado",
-     "ult": "25 (10·10·10 @8)",
+     "ult": "25 (10·10·10 @8), 30 Nov",
      "kg": 25,
-     "nota": "Superset com a 6a",
+     "nota": "Superset com a 6a. 25 × 12/lado se a polia só sobe de 5 em 5",
      "ss": "6a"
     }
    ],
    "cardio": {
     "nome": "Zona 2 · bicicleta do ginásio, a seguir à força",
-    "dur": "15-20 min",
+    "dur": "20 min",
     "alvo": "140-150 bpm, teto 155"
    },
-   "nota": "Primeira sessão depois de ~10 dias parado: cargas habituais mas teto RPE 8 em tudo (2 na reserva). Sem leg ext, step-up e crucifixo hoje.",
    "lembretes": [
     "⚖️ Pesa-te ao acordar.",
-    "🏋️ Força A de regresso: teto RPE 8 em tudo. Depois 15-20 min de Z2."
-   ]
+    "🏋️ Força A completa + 20 min de Z2. É o último treino de força antes do Natal."
+   ],
+   "nota": "A completa de volta (30 séries). Compostos RPE 8, isolamento até RPE 9, nunca RPE 10."
   },
   {
-   "d": "2026-12-20",
+   "d": "2026-12-24",
+   "tipo": "opcional",
+   "titulo": "Véspera de Natal · Z2 leve opcional",
+   "local": "casa · rolo",
+   "cardio": {
+    "nome": "Zona 2 leve em casa (opcional, está no Garmin)",
+    "dur": "45 min",
+    "alvo": "135-145 bpm, teto 150 · Suito ERG ~85-95 W"
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "tipo": "livre",
+   "titulo": "Natal 🎄",
+   "nota": "Sem treino. Bom Natal!"
+  },
+  {
+   "d": "2026-12-26",
    "tipo": "bike",
    "id": "Z2",
    "titulo": "Zona 2 longa",
    "local": "casa · rolo",
-   "duracao": "60-75 min",
+   "duracao": "75 min",
+   "pesagem": true,
    "blocos": [
     "5 min a aquecer",
-    "50-65 min a 140-150 bpm (Suito ERG 95-105 W; a FC manda)",
+    "65 min a 140-150 bpm (Suito ERG: começa a 90 W e sobe 5 W até aos 140 bpm)",
     "5 min a arrefecer"
    ],
    "aquecimento": [
@@ -425,9 +414,103 @@
     "5 min a rodar leve",
     "Alongamento dos flexores da anca"
    ],
-   "nota": "Sem intervalos. A FC manda: acima de 150 baixa os watts.",
+   "nota": "Sem intervalos. Domingo passado ficaste a 131 bpm com 81 W: abaixo da Z2. Desta vez sobe os watts até 140.",
    "lembretes": [
-    "🚴 Z2 longa no rolo, 140-150 bpm, teto 155. DuoResp à mão.",
+    "⚖️ Pesa-te ao acordar.",
+    "🚴 Z2 longa 75 min no rolo (está no Garmin), 140-150 bpm, teto 155."
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "tipo": "forca",
+   "id": "C",
+   "titulo": "Aula de cycling + Força C de tronco",
+   "foco": "empurrar + ombro e braços",
+   "series": 21,
+   "local": "Base 519",
+   "duracao": "~50 + 50 min",
+   "exercicios": [
+    {
+     "n": "1",
+     "k": "supino_plano",
+     "nome": "Supino plano",
+     "maq": "Panatta",
+     "sr": "3 × 10-12",
+     "ult": "ver terça 22",
+     "kg": 17.5,
+     "nota": "⬆️ 17,5 nas três, RPE 8",
+     "un": "kg/lado"
+    },
+    {
+     "n": "2",
+     "k": "landmine",
+     "nome": "Landmine press",
+     "maq": "barra no canto do rack",
+     "sr": "3 × 8-10/lado",
+     "ult": "ver terça 22",
+     "kg": 10,
+     "nota": "Sem RPE 10",
+     "un": "kg + barra"
+    },
+    {
+     "n": "3",
+     "k": "reverse_fly",
+     "nome": "Reverse fly",
+     "maq": "máquina reverse flight",
+     "sr": "3 × 12-15",
+     "ult": "ver terça 22",
+     "kg": 20,
+     "nota": "Ombros em baixo; 3 séries"
+    },
+    {
+     "n": "4",
+     "k": "elev_lat_maq",
+     "nome": "Elevação lateral",
+     "maq": "máquina deltoid raise",
+     "sr": "3 × 12-15",
+     "ult": "ver terça 22",
+     "kg": 10,
+     "nota": "Chegar às 15"
+    },
+    {
+     "n": "5",
+     "k": "curl_martelo",
+     "nome": "Curl martelo",
+     "maq": "halteres",
+     "sr": "3 × 10-12",
+     "ult": "ver terça 22",
+     "kg": 10,
+     "nota": "Séries normais, sem superset"
+    },
+    {
+     "n": "6",
+     "k": "triceps",
+     "nome": "Tríceps na polia, corda",
+     "maq": "multi-polia",
+     "sr": "3 × 12",
+     "ult": "ver terça 22",
+     "kg": 20,
+     "nota": "Séries normais"
+    },
+    {
+     "n": "7",
+     "k": "pushup_plus",
+     "nome": "Push-up plus + dead bug",
+     "maq": "banco",
+     "sr": "3 × 10 + 3 × 8/lado",
+     "ult": "ver terça 22",
+     "kg": 0,
+     "nota": "Superset"
+    }
+   ],
+   "cardio": {
+    "nome": "Aula de cycling, antes da força",
+    "dur": "~45-50 min",
+    "alvo": "Bebe 500 ml entre a aula e a força"
+   },
+   "nota": "Aula primeiro, depois a C de tronco. Mesmas cargas de terça; quem fez o topo das reps a RPE ≤ 8 sobe. Sem aula: faz a C e 30 min de Z2 no rolo.",
+   "lembretes": [
+    "🚴 Aula + C de tronco.",
     "📊 Depois: escreve «analise semanal»."
    ]
   }
@@ -439,11 +522,15 @@
  "alertas": [
   {
    "nivel": "info",
-   "texto": "Teto RPE 9 em tudo: se a última rep é a que não sai, a série acabou uma rep antes."
+   "texto": "Teto RPE 9 em tudo (segunda RPE 8): se a última rep é a que não sai, a série acabou uma rep antes."
+  },
+  {
+   "nivel": "alerta",
+   "texto": "Peso: sem pesagem desde 4 Dez (78,2, acima do aviso de 78,0). Pesa-te seg, qua e sáb ao acordar, sobretudo nesta semana de Natal."
   },
   {
    "nivel": "aviso",
-   "texto": "Peso a subir: 76,8 → 78,2 kg desde 17 Nov e sem pesagem desde 4 Dez. Pesa-te ter, qui e sáb ao acordar."
+   "texto": "O fēnix não envia dados ao Garmin desde 14 Dez: sem FC de repouso, sono nem passos. Abre o Garmin Connect com o relógio perto para sincronizar."
   }
  ]
 }
