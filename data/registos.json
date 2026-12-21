@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T10:54:59.377Z",
+ "atualizado": "2026-12-21T11:01:09.024Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -701,6 +701,40 @@
        "reps": 10
       }
      ]
+    },
+    "goblet@3": {
+     "nome": "Goblet",
+     "sets": [
+      {
+       "kg": 24,
+       "reps": 10
+      },
+      {
+       "kg": 24,
+       "reps": 10
+      },
+      {
+       "kg": 24,
+       "reps": 10
+      }
+     ]
+    },
+    "suitcase@2": {
+     "nome": "Suitcase carry",
+     "sets": [
+      {
+       "kg": 20,
+       "reps": 40
+      },
+      {
+       "kg": 20,
+       "reps": 40
+      },
+      {
+       "kg": 20,
+       "reps": 40
+      }
+     ]
     }
    },
    "aq": {},
@@ -709,7 +743,7 @@
    "lombar": null,
    "notas": "",
    "feito": false,
-   "updatedAt": "2026-12-21T10:54:56.365Z"
+   "updatedAt": "2026-12-21T11:01:06.171Z"
   }
  }
 }
