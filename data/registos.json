@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:18:03.086Z",
+ "atualizado": "2026-12-21T11:18:10.567Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -781,6 +781,26 @@
        "reps": 12
       }
      ]
+    },
+    "triceps@6a": {
+     "nome": "Tríceps na polia, corda",
+     "sets": [
+      {
+       "rpe": 8,
+       "kg": 20,
+       "reps": 12
+      },
+      {
+       "rpe": 8,
+       "kg": 20,
+       "reps": 12
+      },
+      {
+       "rpe": 8,
+       "kg": 20,
+       "reps": 12
+      }
+     ]
     }
    },
    "aq": {},
@@ -789,7 +809,7 @@
    "lombar": null,
    "notas": "",
    "feito": false,
-   "updatedAt": "2026-12-21T11:18:00.223Z"
+   "updatedAt": "2026-12-21T11:18:07.744Z"
   }
  }
 }
