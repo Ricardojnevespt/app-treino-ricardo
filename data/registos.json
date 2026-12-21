@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:01:19.166Z",
+ "atualizado": "2026-12-21T11:06:52.224Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -741,6 +741,26 @@
        "rpe": 8
       }
      ]
+    },
+    "leg_curl@4": {
+     "nome": "Leg curl sentado",
+     "sets": [
+      {
+       "rpe": 7,
+       "kg": 35,
+       "reps": 10
+      },
+      {
+       "rpe": 7,
+       "kg": 35,
+       "reps": 10
+      },
+      {
+       "rpe": 7,
+       "kg": 35,
+       "reps": 10
+      }
+     ]
     }
    },
    "aq": {},
@@ -749,7 +769,7 @@
    "lombar": null,
    "notas": "",
    "feito": false,
-   "updatedAt": "2026-12-21T11:01:16.192Z"
+   "updatedAt": "2026-12-21T11:06:49.451Z"
   }
  }
 }
