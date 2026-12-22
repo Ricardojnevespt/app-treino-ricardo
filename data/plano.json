@@ -1,16 +1,16 @@
 {
  "semana": "2026-12-27",
- "titulo": "Semana de 28 Dez a 3 Jan · dois treinos que rodam",
- "estado": "Estrutura nova, aprovada a 22 Dez: Treino 1 e Treino 2 alternam (24 séries cada). Essencial: 2 forças + bicicleta de sábado. Completa: 3.ª força + 2.ª bicicleta. Cargas a confirmar na análise de 27 Dez.",
+ "titulo": "Semana de 28 Dez a 3 Jan · 3 forças + 3 bicicletas",
+ "estado": "Estrutura nova, aprovada a 22 Dez: Treino 1 e Treino 2 alternam (24 séries cada), 3 forças e 3 bicicletas. Primeiro degrau de uma subida por etapas até 7 Fev. Cargas e intervalos a confirmar na análise de 27 Dez.",
  "regras": [
   "Os treinos rodam: 1, 2, 1, 2. Se falhares um dia, o próximo treino é sempre o que se segue na rotação.",
-  "Essencial da semana: 2 forças + bicicleta de sábado. A 3.ª força e a 2.ª bicicleta completam a semana.",
+  "Se a semana apertar: sai primeiro a Z2 de quarta, depois a de segunda, depois a força de domingo. Duas forças e a bicicleta de sábado ficam sempre.",
   "Compostos a RPE 8 (2 na reserva). Isolamento até RPE 9. Teto RPE 9 em tudo: nunca RPE 10 (é falha). A série acaba uma rep antes da que não sai.",
   "Hip thrust, hack squat e prensa nunca além de 2 na reserva. Hiperextensão a RPE 6.",
   "3 séries em tudo. Topo das reps em todas as séries a RPE ≤ 8 → sobe na sessão seguinte. Saltos até ~10 %.",
   "Lombar até 3/10 e a não piorar. Acima disso o exercício sai da sessão.",
   "DuoResp no saco: só se a falta de ar não passar em 1-2 min de descanso.",
-  "Extras se sobrarem 10-15 min, no máximo dois: primeiro gémeos + tibial, depois extensão de pernas, crucifixo ou curl martelo."
+  "Sem exercícios extra esta semana: a novidade é o número de sessões. Se a FC de repouso de 7 dias passar de 71 ou houver cãibras, saem os intervalos."
  ],
  "zona2": "Zona 2: 140-150 bpm, teto 155. Em casa: Suito em ERG a 95-105 W. Acima de 150 baixa os watts; abaixo de 140 sobe 5 W.",
  "fcRegra": "Se a média de 7 dias da FC de repouso estiver em 72 bpm ou mais no próprio dia, faz Zona 2 leve em casa em vez do ginásio.",
@@ -36,19 +36,30 @@
  "dias": [
   {
    "d": "2026-12-28",
-   "tipo": "opcional",
-   "titulo": "Zona 2 em casa (opcional)",
+   "tipo": "bike",
+   "id": "Z2",
+   "titulo": "Zona 2 em casa",
    "local": "casa · rolo",
+   "duracao": "45 min",
    "pesagem": true,
-   "cardio": {
-    "nome": "Zona 2 em casa, completa a semana",
-    "dur": "45 min",
-    "alvo": "140-150 bpm, teto 155 · Suito ERG a partir de 90 W"
-   },
+   "blocos": [
+    "5 min a aquecer",
+    "35 min a 140-150 bpm (Suito ERG: começa a 90 W e sobe 5 W até aos 140 bpm)",
+    "5 min a arrefecer"
+   ],
+   "aquecimento": [
+    "Os primeiros 5 min a rodar leve"
+   ],
+   "arrefecimento": [
+    "5 min a rodar leve",
+    "Alongamento dos flexores da anca"
+   ],
    "lembretes": [
     "⚖️ Pesa-te ao acordar.",
-    "📏 Se ainda não mediste a nuca-parede, faz hoje às 20h00 (a última é de 18 Set)."
-   ]
+    "📏 Se ainda não mediste a nuca-parede, faz hoje às 20h00 (a última é de 18 Set).",
+    "🚴 Zona 2, 45 min no rolo."
+   ],
+   "nota": "Cabe em casa ao fim da tarde."
   },
   {
    "d": "2026-12-29",
@@ -160,13 +171,29 @@
   },
   {
    "d": "2026-12-30",
-   "tipo": "livre",
-   "titulo": "Livre",
+   "tipo": "bike",
+   "id": "Z2",
+   "titulo": "Zona 2 em casa",
+   "local": "casa · rolo",
+   "duracao": "45 min",
    "pesagem": true,
-   "nota": "Se o ginásio fechar amanhã, faz hoje o Treino 2.",
+   "blocos": [
+    "5 min a aquecer",
+    "35 min a 140-150 bpm (Suito ERG: começa a 90 W e sobe 5 W até aos 140 bpm)",
+    "5 min a arrefecer"
+   ],
+   "aquecimento": [
+    "Os primeiros 5 min a rodar leve"
+   ],
+   "arrefecimento": [
+    "5 min a rodar leve",
+    "Alongamento dos flexores da anca"
+   ],
    "lembretes": [
-    "⚖️ Pesa-te ao acordar."
-   ]
+    "⚖️ Pesa-te ao acordar.",
+    "🚴 Zona 2, 45 min no rolo."
+   ],
+   "nota": "Se o ginásio fechar a 31, faz hoje o Treino 2 e passa esta bicicleta para amanhã. É a primeira sessão a sair se a semana apertar."
   },
   {
    "d": "2026-12-31",
@@ -271,7 +298,7 @@
      "Core, 2 voltas: suitcase carry 20 kg, 40 m/lado"
     ]
    },
-   "nota": "Véspera de Ano Novo: confirma o horário do ginásio. Podes passar para quarta 30.",
+   "nota": "Véspera de Ano Novo: confirma o horário do ginásio. Se fechar, troca com a bicicleta de quarta 30.",
    "lembretes": [
     "🏋️ Treino 2. Hack squat pela primeira vez: calibrar a RPE 7."
    ]
@@ -411,7 +438,7 @@
      "Core, 2 voltas: dead bug 8/lado"
     ]
    },
-   "nota": "Completa a semana. Se fores à aula de cycling, faz a força antes. Se falhares um dia, o próximo treino é sempre o que se segue na rotação.",
+   "nota": "Terceira força da semana. Se fores à aula de cycling, faz a força antes, e nessa semana o sábado é só Zona 2 e a bicicleta de quarta sai. Se falhares um dia, o próximo treino é sempre o que se segue na rotação.",
    "lembretes": [
     "🏋️ Treino 1 outra vez: onde fizeste o topo das reps a RPE ≤ 8, sobe a carga.",
     "📊 Depois: escreve «analise semanal»."
