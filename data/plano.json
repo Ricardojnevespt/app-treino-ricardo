@@ -425,11 +425,7 @@
  "alertas": [
   {
    "nivel": "alerta",
-   "texto": "Peso: sem pesagem desde 4 Dez (78,2, acima do aviso de 78,0). Pesa-te seg, qua e sáb ao acordar."
-  },
-  {
-   "nivel": "aviso",
-   "texto": "O fēnix não envia dados ao Garmin desde 14 Dez: sem FC de repouso, sono nem passos. Abre o Garmin Connect com o relógio perto para sincronizar."
+   "texto": "Peso: 78,9 a 22 Dez, acima do aviso de 78,0. Pesa-te seg, qua e sáb ao acordar, em jejum. Conta a média de 3 pesagens."
   }
  ]
 }
