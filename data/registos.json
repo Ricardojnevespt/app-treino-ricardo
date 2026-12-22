@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:32:52.811Z",
+ "atualizado": "2026-12-22T11:36:22.808Z",
  "registos": {
   "2026-11-30": {
    "d": "2026-11-30",
@@ -835,7 +835,18 @@
    "d": "2026-12-22",
    "sessao": "C",
    "titulo": "Força C de tronco",
-   "ex": {},
+   "ex": {
+    "supino_plano@1": {
+     "nome": "Supino plano",
+     "sets": [
+      {
+       "kg": 20,
+       "reps": 10,
+       "rpe": 8
+      }
+     ]
+    }
+   },
    "aq": {
     "0": true,
     "1": true,
@@ -849,7 +860,7 @@
    "lombar": null,
    "notas": "",
    "feito": false,
-   "updatedAt": "2026-12-22T11:32:50.032Z"
+   "updatedAt": "2026-12-22T11:36:19.911Z"
   }
  }
 }
