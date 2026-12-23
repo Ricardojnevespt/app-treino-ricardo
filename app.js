@@ -16,7 +16,7 @@ const NOMES = {
   supino_plano: "Supino plano Panatta", supino_incl: "Supino inclinado Panatta", reverse_fly_mf: "Reverse fly (Multi Flight)",
   reverse_fly: "Reverse fly (reverse flight)", triceps: "Tríceps corda", pallof: "Pallof press", goblet: "Goblet",
   gemeos: "Gémeos", leg_ext: "Leg extension", leg_curl: "Leg curl sentado", suitcase: "Suitcase carry",
-  landmine: "Landmine press", hiperext: "Hiperextensão 45°", step_up: "Step-up", pushup_plus: "Push-up plus", peck_deck: "Crucifixo (peck deck)", curl_biceps: "Curl de bíceps",
+  landmine: "Landmine press", hack_squat: "Hack squat", hiperext: "Hiperextensão 45°", step_up: "Step-up", pushup_plus: "Push-up plus", peck_deck: "Crucifixo (peck deck)", curl_biceps: "Curl de bíceps",
   bulgaro_casa: "Búlgaro (casa)", supino_incl_casa: "Supino inclinado halteres (casa)", rdl_casa: "Peso morto romeno (casa)",
   crucifixo_casa: "Crucifixo halteres (casa)", remada_uni_casa: "Remada unilateral (casa)", leg_curl_bola: "Leg curl na bola", prancha_bola: "Prancha na bola",
 };
@@ -229,7 +229,7 @@ function viewHoje(m) {
     ${dia.nota ? `<p class="note" style="margin:4px 0 0">${esc(dia.nota)}</p>` : ""}</section>`;
 
   if (dia.tipo === "forca") {
-    html += checklist("aq", "Aquecimento", S.plano.aquecimentoForca, dia);
+    html += checklist("aq", "Aquecimento", dia.aquecimento || S.plano.aquecimentoForca, dia);
     dia.exercicios.forEach((e) => (html += exCard(dia, e)));
     if (dia.cardio) html += cardioCard(dia, dia.cardio, "+");
     html += checklist("arr", "Arrefecimento", S.plano.arrefecimentoForca, dia);
