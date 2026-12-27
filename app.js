@@ -62,13 +62,15 @@ function ensureLog(dia) {
 function touch(l) { l.updatedAt = new Date().toISOString(); save(LS_LOGS, S.logs); scheduleSync(); }
 
 // ---------- dados derivados
+/** Séries prescritas, a partir de "2 × 10" ou "3 × 10-12". */
+function setsTarget(e) { const m = String(e.sr || "").match(/^\s*(\d+)\s*×/); return m ? Number(m[1]) : 3; }
 function setsDone(ex) { return (ex?.sets || []).filter((s) => s.kg != null || s.reps != null || s.rpe != null).length; }
 function dayProgress(dia) {
   const l = logFor(dia.d); if (!l) return 0;
   if (l.feito) return 1;
   if (dia.tipo === "forca") {
-    const tot = dia.exercicios.length * 3; let n = 0;
-    dia.exercicios.forEach((e) => (n += Math.min(3, setsDone(l.ex[e.k + "@" + e.n]))));
+    const tot = dia.exercicios.reduce((a, e) => a + setsTarget(e), 0); let n = 0;
+    dia.exercicios.forEach((e) => (n += Math.min(setsTarget(e), setsDone(l.ex[e.k + "@" + e.n]))));
     return tot ? n / tot : 0;
   }
   return l.cardio && (l.cardio.min || l.cardio.fc) ? 0.5 : 0;
@@ -263,7 +265,7 @@ function exCard(dia, e) {
   const key = e.k + "@" + e.n;
   const l = logFor(dia.d);
   const ex = l?.ex?.[key] || { sets: [] };
-  const n = Math.max(3, ex.sets.length);
+  const n = Math.max(setsTarget(e), ex.sets.length);
   const prev = lastLogged(e.k, dia.d);
   const un = e.un || "kg";
   const kgTxt = e.kg == null ? "?" : e.kg ? fmtN(e.kg) : "corpo";
@@ -275,7 +277,7 @@ function exCard(dia, e) {
       <label class="field"><input inputmode="numeric" aria-label="reps série ${i + 1}" data-f="reps" value="${s.reps ?? ""}" placeholder="${repsTarget(e.sr)}"></label>
       <div class="rpe">${[6, 7, 8, 9, 10].map((r) => `<button type="button" data-rpe="${r}" class="${s.rpe === r ? "on r" + r : ""}" aria-pressed="${s.rpe === r}">${r}</button>`).join("")}</div></div>`;
   }
-  const done = setsDone(ex) >= 3;
+  const done = setsDone(ex) >= setsTarget(e);
   const hint = progressionHint(e, ex);
   const prevTxt = prev ? `${fmtD(prev.d)}: ${prev.sets.map((s) => `${s.kg ?? "–"}×${s.reps ?? "–"}${s.rpe ? " @" + s.rpe : ""}`).join(" · ")}` : esc(e.ult);
   return `<section class="card ex ${done ? "done" : ""}" data-ex="${esc(key)}">
@@ -291,6 +293,7 @@ function exCard(dia, e) {
 }
 function progressionHint(e, ex) {
   const s = (ex.sets || []).filter((x) => x.reps != null);
+  if (setsTarget(e) < 3) return null; // sessão leve: sem sugestões de subida
   if (s.length < 3) {
     const f = ex.sets?.[0];
     if (f?.rpe != null && f.rpe <= 6 && e.kg) return { t: "1.ª série com mais de 3 na reserva: sobe um passo na 2.ª (+2,5 kg máquina, +1-2 kg halteres)." };
@@ -363,9 +366,9 @@ function bindHoje(m, dia) {
         touch(ensureLog(dia)); refreshCard(card, dia, e);
       }));
     });
-    card.querySelector("[data-addset]").addEventListener("click", () => { const ex = getEx(); while (ex.sets.length < 3) ex.sets.push({}); ex.sets.push({}); touch(ensureLog(dia)); refreshCard(card, dia, e); });
+    card.querySelector("[data-addset]").addEventListener("click", () => { const ex = getEx(); while (ex.sets.length < setsTarget(e)) ex.sets.push({}); ex.sets.push({}); touch(ensureLog(dia)); refreshCard(card, dia, e); });
     card.querySelector("[data-fill]").addEventListener("click", () => {
-      const ex = getEx(); while (ex.sets.length < 3) ex.sets.push({});
+      const ex = getEx(); while (ex.sets.length < setsTarget(e)) ex.sets.push({});
       ex.sets.forEach((s) => { if (s.kg == null) s.kg = e.kg ?? 0; if (s.reps == null) s.reps = num(repsTarget(e.sr)); });
       touch(ensureLog(dia)); refreshCard(card, dia, e);
     });
@@ -397,7 +400,7 @@ function refreshCard(card, dia, e) {
 }
 function updateMeta(card, dia, e) {
   const ex = logFor(dia.d)?.ex?.[e.k + "@" + e.n] || { sets: [] };
-  card.classList.toggle("done", setsDone(ex) >= 3);
+  card.classList.toggle("done", setsDone(ex) >= setsTarget(e));
   card.querySelector(".hint")?.remove();
   const h = progressionHint(e, ex);
   if (h) { const d = document.createElement("div"); d.className = "hint" + (h.w ? " w" : ""); d.textContent = h.t; card.querySelector(".ex-foot").before(d); }
